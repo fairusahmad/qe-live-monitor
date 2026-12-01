@@ -1,103 +1,3 @@
-C                3.6444920457        2.8303955567       26.3641400837
-C                4.8912205498        3.4798101194       26.2106616723
-C                4.9232456849        4.8805186774       25.8998673280
-C                6.1611945173        5.5582630174       25.6531690390
-C                6.1694389564        7.0150801347       25.6720692718
-C                7.4269573691        7.7506285871       25.6531690390
-C                7.3949267686        9.1615958944       25.8998673280
-C               10.9960488647        9.8908573777       26.7541160923
-C                4.8350031511        0.7341787548       26.9343699330
-C                6.0922477626        1.3972247185       26.7541160923
-C                6.1198868462        2.7771284821       26.3561029561
-C                7.2916092787        3.4634478941       25.9822773147
-N                7.3274552409        4.7986284563       25.5948204062
-N                8.6679505584        7.1204344535       25.5948204062
-C                9.8063278627        7.8190682484       25.9822773147
-C                9.8148366924        9.1769693472       26.3561029561
-C               13.4883980531        9.8408153813       26.9418301208
-C                7.3275688065        0.6878900648       26.7599501885
-C                8.5086335244        1.3950689480       26.3678541909
-C                8.5175573752        2.7586644282       25.9849146729
-N                9.6569542393        3.4537397238       25.5979276889
-N               10.9974078652        5.7754735090       25.5979276889
-C               11.0296622967        7.1097577862       25.9849146729
-C               12.2061086976        7.7992838078       26.3678541909
-C               12.2280112165        9.1757052985       26.7599501885
-C               15.8983109290        9.8564411249       26.3725993080
-C                9.7310062039        0.6891505759       26.2229749421
-C               10.9290256367        1.4131282749       25.9106801463
-C               10.8966937878        2.8265980917       25.6667222586
-C               12.1540164696        3.5598826964       25.6825711899
-C               12.1603982245        5.0153983820       25.6667222586
-C               13.4006649180        5.6941330879       25.9106801463
-C               13.4286382806        7.0936372004       26.2229749421
-C               14.6798222002        7.7459567381       26.3725993080
-C               14.7152385483        9.1324986911       26.7425107924
-MN               9.1623307556        5.2871332487       25.2918819224
-
-
-
-     Writing config-only to output data dir ./output/VLAB.save/ :
-     XML data file
-     NEW-OLD atomic charge density approx. for the potential
-
-     negative rho (up, down):  2.311E-03 2.137E-03
-     Generating pointlists ...
-
-     total cpu time spent up to now is     9114.8 secs
-
-     per-process dynamical memory:   492.2 Mb
-
-     Self-consistent Calculation
-
-     iteration #  1     ecut=    60.00 Ry     beta= 0.01
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          1456 MiB given to the printing process from OS
-           480 MiB allocation reported by mallinfo(arena+hblkhd)
-         25067 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  1.00E-06,  avg # of iterations = 16.5
-
-     negative rho (up, down):  4.305E-03 4.243E-03
-
-     total cpu time spent up to now is     9345.4 secs
-
-     total energy              =  -11524.80432087 Ry
-     estimated scf accuracy    <       0.04327767 Ry
-
-     total magnetization       =     2.02 Bohr mag/cell
-     absolute magnetization    =     3.64 Bohr mag/cell
-
-     iteration #  2     ecut=    60.00 Ry     beta= 0.01
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          1456 MiB given to the printing process from OS
-           480 MiB allocation reported by mallinfo(arena+hblkhd)
-         29306 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  3.07E-06,  avg # of iterations =  1.5
-
-     negative rho (up, down):  4.267E-03 4.200E-03
-
-     total cpu time spent up to now is     9406.6 secs
-
-     total energy              =  -11524.80286885 Ry
-     estimated scf accuracy    <       0.03810886 Ry
-
-     total magnetization       =     2.03 Bohr mag/cell
-     absolute magnetization    =     3.64 Bohr mag/cell
-
-     iteration #  3     ecut=    60.00 Ry     beta= 0.01
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          1456 MiB given to the printing process from OS
-           480 MiB allocation reported by mallinfo(arena+hblkhd)
-         25960 MiB available memory on the node where the printing process lives
-------------------
      ethr =  2.70E-06,  avg # of iterations =  2.0
 
      negative rho (up, down):  5.048E-03 4.260E-03
@@ -297,4 +197,104 @@ MN               9.1623307556        5.2871332487       25.2918819224
           1456 MiB given to the printing process from OS
            480 MiB allocation reported by mallinfo(arena+hblkhd)
          25821 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.96E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.658E-02 6.507E-03
+
+     total cpu time spent up to now is    10124.5 secs
+
+     total energy              =  -11524.79299101 Ry
+     estimated scf accuracy    <       0.00018654 Ry
+
+     total magnetization       =     2.04 Bohr mag/cell
+     absolute magnetization    =     3.65 Bohr mag/cell
+
+     iteration # 14     ecut=    60.00 Ry     beta= 0.01
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          1456 MiB given to the printing process from OS
+           480 MiB allocation reported by mallinfo(arena+hblkhd)
+         24357 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.32E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.671E-02 6.527E-03
+
+     total cpu time spent up to now is    10196.8 secs
+
+     total energy              =  -11524.79294652 Ry
+     estimated scf accuracy    <       0.00038361 Ry
+
+     total magnetization       =     2.04 Bohr mag/cell
+     absolute magnetization    =     3.65 Bohr mag/cell
+
+     iteration # 15     ecut=    60.00 Ry     beta= 0.01
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          1456 MiB given to the printing process from OS
+           480 MiB allocation reported by mallinfo(arena+hblkhd)
+         28490 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.32E-08,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.669E-02 6.495E-03
+
+     total cpu time spent up to now is    10265.6 secs
+
+     total energy              =  -11524.79300602 Ry
+     estimated scf accuracy    <       0.00006888 Ry
+
+     total magnetization       =     2.04 Bohr mag/cell
+     absolute magnetization    =     3.65 Bohr mag/cell
+
+     iteration # 16     ecut=    60.00 Ry     beta= 0.01
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          1456 MiB given to the printing process from OS
+           480 MiB allocation reported by mallinfo(arena+hblkhd)
+         26791 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.88E-09,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.704E-02 6.560E-03
+
+     total cpu time spent up to now is    10330.6 secs
+
+     total energy              =  -11524.79301263 Ry
+     estimated scf accuracy    <       0.00005069 Ry
+
+     total magnetization       =     2.04 Bohr mag/cell
+     absolute magnetization    =     3.65 Bohr mag/cell
+
+     iteration # 17     ecut=    60.00 Ry     beta= 0.01
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          1456 MiB given to the printing process from OS
+           480 MiB allocation reported by mallinfo(arena+hblkhd)
+         25958 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.59E-09,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.678E-02 6.472E-03
+
+     total cpu time spent up to now is    10395.8 secs
+
+     total energy              =  -11524.79300794 Ry
+     estimated scf accuracy    <       0.00005268 Ry
+
+     total magnetization       =     2.04 Bohr mag/cell
+     absolute magnetization    =     3.65 Bohr mag/cell
+
+     iteration # 18     ecut=    60.00 Ry     beta= 0.01
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          1456 MiB given to the printing process from OS
+           480 MiB allocation reported by mallinfo(arena+hblkhd)
+         30021 MiB available memory on the node where the printing process lives
 ------------------
